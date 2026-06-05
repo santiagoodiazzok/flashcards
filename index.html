@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrainFlip - Flashcards Premium de Estudio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- SVG Icon Library (Offline-compatible) -->
+  <svg style="display: none;">
+    <symbol id="icon-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+      <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+    </symbol>
+    <symbol id="icon-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10"></circle>
+      <line x1="2" y1="12" x2="22" y2="12"></line>
+      <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+    </symbol>
+    <symbol id="icon-trending-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+      <polyline points="17 6 23 6 23 12"></polyline>
+    </symbol>
+    <symbol id="icon-book-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+      <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+    </symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="12" y1="5" x2="12" y2="19"></line>
+      <line x1="5" y1="12" x2="19" y2="12"></line>
+    </symbol>
+    <symbol id="icon-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="3 6 5 6 21 6"></polyline>
+      <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+      <line x1="10" y1="11" x2="10" y2="17"></line>
+      <line x1="14" y1="11" x2="14" y2="17"></line>
+    </symbol>
+    <symbol id="icon-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+      <path d="M18.5 2.5a2.121 2.121 0 1 1 3 3L12 15l-4 1 1-4z"></path>
+    </symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="5 3 19 12 5 21 5 3"></polygon>
+    </symbol>
+    <symbol id="icon-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="3" width="7" height="7"></rect>
+      <rect x="14" y="3" width="7" height="7"></rect>
+      <rect x="14" y="14" width="7" height="7"></rect>
+      <rect x="3" y="14" width="7" height="7"></symbol>
+    <symbol id="icon-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="8" r="7"></circle>
+      <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+    </symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10"></circle>
+      <polyline points="12 6 12 12 16 14"></polyline>
+    </symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+      <polyline points="7 10 12 15 17 10"></polyline>
+      <line x1="12" y1="15" x2="12" y2="3"></line>
+    </symbol>
+    <symbol id="icon-upload" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+      <polyline points="17 8 12 3 7 8"></polyline>
+      <line x1="12" y1="3" x2="12" y2="15"></line>
+    </symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+    </symbol>
+    <symbol id="icon-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="19" y1="12" x2="5" y2="12"></line>
+      <polyline points="12 19 5 12 12 5"></polyline>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="20 6 9 17 4 12"></polyline>
+    </symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="11" cy="11" r="8"></circle>
+      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+    </symbol>
+    <symbol id="icon-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m11.314 11.314l.707-.707M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"></path>
+    </symbol>
+    <symbol id="icon-activity" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+    </symbol>
+  </svg>
+
+  <!-- Sidebar Navigation -->
+  <aside class="sidebar" id="app-sidebar">
+    <div class="sidebar-brand">
+      <div class="sidebar-logo">BF</div>
+      <span class="sidebar-title text-gradient">BrainFlip</span>
+    </div>
+    <ul class="sidebar-menu">
+      <li class="menu-item active" data-target="dashboard">
+        <a>
+          <svg class="btn-icon" width="20" height="20"><use href="#icon-grid"></use></svg>
+          Panel Principal
+        </a>
+      </li>
+      <li class="menu-item" data-target="decks">
+        <a>
+          <svg class="btn-icon" width="20" height="20"><use href="#icon-book-open"></use></svg>
+          Mis Barajas
+        </a>
+      </li>
+      <li class="menu-item" data-target="epidemiologia">
+        <a>
+          <svg class="btn-icon" width="20" height="20"><use href="#icon-activity"></use></svg>
+          Epidemiología
+        </a>
+      </li>
+      <li class="menu-item" data-target="deck-manager" id="menu-deck-manager" style="display: none;">
+        <a>
+          <svg class="btn-icon" width="20" height="20"><use href="#icon-edit"></use></svg>
+          Editor de Baraja
+        </a>
+      </li>
+    </ul>
+    <div class="sidebar-footer">
+      <button class="theme-toggle-btn" id="theme-toggle">
+        <svg class="theme-icon" width="16" height="16"><use href="#icon-sun"></use></svg>
+        <span id="theme-text">Modo Claro</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Main App Wrapper -->
+  <div class="main-wrapper">
+    <header class="top-bar">
+      <div class="page-title-container">
+        <button class="menu-toggle" id="sidebar-toggle">☰</button>
+        <h2 id="current-page-header">Panel Principal</h2>
+      </div>
+      <div style="display: flex; gap: 12px;">
+        <button class="btn btn-outline" id="import-deck-btn" style="padding: 8px 14px;">
+          <svg width="16" height="16"><use href="#icon-upload"></use></svg>
+          Importar
+        </button>
+      </div>
+    </header>
+
+    <main class="main-content">
+
+      <!-- ==========================================
+           SECTION 1: DASHBOARD
+           ========================================== -->
+      <section class="app-section active" id="section-dashboard">
+        <div class="welcome-card">
+          <h1 class="welcome-title">¡Hola, a estudiar! 🧠</h1>
+          <p class="welcome-desc">Esta aplicación está precargada con resúmenes clave de tus PDF de clase (Empresa, SMART, Cultura Organizacional y Gestión de Proyectos). Selecciona una baraja y activa tu retención mental.</p>
+          <button class="btn btn-primary" id="dashboard-start-btn">
+            <svg width="18" height="18"><use href="#icon-play"></use></svg>
+            Comenzar a Repasar
+          </button>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon purple">
+              <svg width="24" height="24"><use href="#icon-book-open"></use></svg>
+            </div>
+            <div class="stat-info">
+              <h3>Total Tarjetas</h3>
+              <div class="stat-number" id="stat-total-cards">0</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon blue">
+              <svg width="24" height="24"><use href="#icon-check"></use></svg>
+            </div>
+            <div class="stat-info">
+              <h3>Sesiones de Estudio</h3>
+              <div class="stat-number" id="stat-total-sessions">0</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon green">
+              <svg width="24" height="24"><use href="#icon-award"></use></svg>
+            </div>
+            <div class="stat-info">
+              <h3>Precisión en Quiz</h3>
+              <div class="stat-number" id="stat-best-accuracy">0%</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon orange">
+              <svg width="24" height="24"><use href="#icon-clock"></use></svg>
+            </div>
+            <div class="stat-info">
+              <h3>Tiempo en Juego</h3>
+              <div class="stat-number" id="stat-match-record">--</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-header">
+          <h3 class="section-title">Administración y Proyectos</h3>
+        </div>
+        <div class="decks-grid" id="dashboard-decks-grid">
+          <!-- Dynamic Deck Cards here -->
+        </div>
+
+        <div class="section-header" style="margin-top: 40px;">
+          <h3 class="section-title">Epidemiología</h3>
+        </div>
+        <div class="decks-grid" id="dashboard-epidemiologia-decks-grid">
+          <!-- Dynamic Epidemiology Deck Cards here -->
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SECTION 2: DECK SELECTION (MIS BARAJAS)
+           ========================================== -->
+      <section class="app-section" id="section-decks">
+        <div class="section-header">
+          <h3 class="section-title">Biblioteca de Barajas</h3>
+          <button class="btn btn-primary" id="create-deck-btn">
+            <svg width="16" height="16"><use href="#icon-plus"></use></svg>
+            Nueva Baraja
+          </button>
+        </div>
+        <div class="decks-grid" id="library-decks-grid">
+          <!-- Dynamic Deck Cards here -->
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SECTION 7: EPIDEMIOLOGIA
+           ========================================== -->
+      <section class="app-section" id="section-epidemiologia">
+        <div class="section-header">
+          <h3 class="section-title">Epidemiología Veterinaria</h3>
+        </div>
+        <div class="decks-grid" id="epidemiologia-decks-grid">
+          <!-- Dynamic Epidemiology Decks here -->
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SECTION 3: STUDY DECK (FLASHCARDS MODE)
+           ========================================== -->
+      <section class="app-section" id="section-study">
+        <div class="study-container">
+          <div class="study-header-bar">
+            <button class="study-back-btn" id="study-back">
+              <svg width="16" height="16"><use href="#icon-arrow-left"></use></svg>
+              Volver
+            </button>
+            <div class="progress-container">
+              <div class="progress-info">
+                <span id="study-progress-text">Tarjeta 1 de 10</span>
+                <span id="study-progress-percent">10%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" id="study-progress-fill"></div>
+              </div>
+            </div>
+            <div class="deck-card-count" id="study-deck-name">Nombre Baraja</div>
+          </div>
+
+          <!-- The Flashcard -->
+          <div class="flashcard-wrapper" id="flashcard">
+            <div class="flashcard-inner">
+              <div class="card-face card-face-front">
+                <span class="card-label">Pregunta</span>
+                <div class="card-text" id="card-question-text">¿Pregunta de estudio?</div>
+                <span class="card-hint-notice">Haz clic en la tarjeta o presiona ESPACIO para voltear</span>
+              </div>
+              <div class="card-face card-face-back">
+                <span class="card-label">Respuesta</span>
+                <div class="card-text" id="card-answer-text">Respuesta detallada con información.</div>
+                <span class="card-hint-notice">Califica tu dificultad para continuar</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Evaluation controls -->
+          <div class="study-controls" id="evaluation-controls" style="visibility: hidden;">
+            <div class="feedback-grid">
+              <button class="feedback-btn hard" data-score="1">
+                <span class="feedback-score">Difícil</span>
+                <span class="feedback-desc">No lo recordé</span>
+              </button>
+              <button class="feedback-btn medium" data-score="2">
+                <span class="feedback-score">Medio</span>
+                <span class="feedback-desc">Tardé en recordar</span>
+              </button>
+              <button class="feedback-btn easy" data-score="3">
+                <span class="feedback-score">Fácil</span>
+                <span class="feedback-desc">Lo recordé de inmediato</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="keyboard-hints">
+            <span><kbd class="kbd-key">Espacio</kbd> Voltear tarjeta</span>
+            <span><kbd class="kbd-key">1</kbd>, <kbd class="kbd-key">2</kbd>, <kbd class="kbd-key">3</kbd> Calificar</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SECTION 4: QUIZ MODE
+           ========================================== -->
+      <section class="app-section" id="section-quiz">
+        <!-- Setup / Question Screen -->
+        <div class="quiz-container" id="quiz-question-screen">
+          <div class="study-header-bar" style="margin-bottom: 24px; border: none; padding: 0;">
+            <button class="study-back-btn" id="quiz-back">
+              <svg width="16" height="16"><use href="#icon-arrow-left"></use></svg>
+              Salir del Quiz
+            </button>
+            <div class="deck-card-count" id="quiz-deck-name">Baraja</div>
+          </div>
+
+          <div class="quiz-question-box">
+            <div class="quiz-number" id="quiz-card-number">PREGUNTA 1 DE 10</div>
+            <div class="quiz-question-text" id="quiz-question-text">¿Cuál es la definición correspondiente a...?</div>
+          </div>
+
+          <div class="quiz-options-list" id="quiz-options-container">
+            <!-- Dynamic multiple choices will be generated here -->
+          </div>
+
+          <div class="quiz-footer">
+            <div class="progress-container" style="margin: 0; flex-grow: 1; max-width: 250px;">
+              <div class="progress-bar">
+                <div class="progress-fill" id="quiz-progress-fill"></div>
+              </div>
+            </div>
+            <button class="btn btn-primary" id="quiz-next-btn" style="display: none;">Siguiente</button>
+          </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div class="quiz-container" id="quiz-results-screen" style="display: none;">
+          <div class="results-container">
+            <div class="results-score-circle">
+              <span class="results-score-val" id="results-score-text">8/10</span>
+              <span class="results-score-label">Correctas</span>
+            </div>
+            <h2 class="results-verdict" id="results-verdict">¡Buen Trabajo!</h2>
+            <p class="results-desc" id="results-desc">Sigue practicando para consolidar todos los términos en tu memoria a largo plazo.</p>
+            
+            <div class="results-actions">
+              <button class="btn btn-secondary" id="quiz-btn-restart">Intentar de nuevo</button>
+              <button class="btn btn-primary" id="quiz-btn-exit">Terminar</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SECTION 5: MATCH GAME MODE
+           ========================================== -->
+      <section class="app-section" id="section-match">
+        <div class="match-board-container">
+          <div class="match-stats-bar">
+            <button class="study-back-btn" id="match-back">
+              <svg width="16" height="16"><use href="#icon-arrow-left"></use></svg>
+              Salir del Juego
+            </button>
+            <div style="display: flex; gap: 24px; align-items: center;">
+              <div>Tiempo: <span class="match-timer" id="match-timer">00.00s</span></div>
+              <div class="match-best">Mejor Récord: <span id="match-best-time">--</span></div>
+            </div>
+            <div class="deck-card-count" id="match-deck-name">Baraja</div>
+          </div>
+
+          <!-- Board Grid -->
+          <div class="match-grid" id="match-cards-grid">
+            <!-- Dynamic 12 items here (6 questions + 6 answers mixed) -->
+          </div>
+
+          <!-- Game Complete Overlay (Injectable or shown inside) -->
+          <div class="quiz-container" id="match-victory-screen" style="display: none; margin-top: 20px;">
+            <div class="results-container" style="padding: 0;">
+              <div class="stat-icon green" style="width: 80px; height: 80px; border-radius: 50%; font-size: 32px; margin-bottom: 20px; align-self: center;">⏱️</div>
+              <h2 class="results-verdict">¡Emparejado Completado!</h2>
+              <p class="results-desc" style="margin-bottom: 24px;">Lograste emparejar todos los conceptos en un tiempo de: <strong id="match-victory-time" style="color: hsl(var(--success)); font-size: 20px;">12.45s</strong></p>
+              
+              <div class="results-actions">
+                <button class="btn btn-secondary" id="match-btn-restart">Jugar otra vez</button>
+                <button class="btn btn-primary" id="match-btn-exit">Terminar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SECTION 6: DECK MANAGER / EDITOR
+           ========================================== -->
+      <section class="app-section" id="section-deck-manager">
+        <div class="deck-manager-container">
+          <div class="library-deck-info">
+            <div>
+              <h1 id="manager-deck-title">Nombre de la Baraja</h1>
+              <p id="manager-deck-desc" style="color: hsl(var(--text-secondary)); font-size: 14px; margin-top: 4px;">Descripción de la baraja.</p>
+            </div>
+            <div style="display: flex; gap: 10px;">
+              <button class="btn btn-secondary" id="manager-btn-export">
+                <svg width="14" height="14"><use href="#icon-download"></use></svg>
+                Exportar JSON
+              </button>
+              <button class="btn btn-outline" id="manager-btn-delete-deck" style="border-color: hsl(var(--error-glow)); color: hsl(var(--error));">
+                <svg width="14" height="14"><use href="#icon-trash"></use></svg>
+                Eliminar Baraja
+              </button>
+            </div>
+          </div>
+
+          <div class="search-filters-bar">
+            <div class="search-input-wrapper">
+              <svg class="search-icon" width="16" height="16"><use href="#icon-search"></use></svg>
+              <input type="text" class="search-input" id="cards-search-input" placeholder="Buscar tarjetas por pregunta o respuesta...">
+            </div>
+            <button class="btn btn-primary" id="add-card-btn">
+              <svg width="14" height="14"><use href="#icon-plus"></use></svg>
+              Añadir Tarjeta
+            </button>
+          </div>
+
+          <div class="cards-table-container">
+            <table class="cards-table">
+              <thead>
+                <tr>
+                  <th>Pregunta</th>
+                  <th>Respuesta</th>
+                  <th style="text-align: right;">Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="manager-cards-tbody">
+                <!-- Dynamic cards row here -->
+              </tbody>
+            </table>
+            <div id="manager-empty-state" class="empty-state" style="display: none;">
+              <div class="empty-icon">📭</div>
+              <h3>No hay tarjetas en esta baraja</h3>
+              <p>Comienza a agregar tarjetas manualmente presionando el botón "Añadir Tarjeta".</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ==========================================
+       MODALS
+       ========================================== -->
+  
+  <!-- Modal: Crear/Editar Baraja -->
+  <div class="modal-overlay" id="modal-deck">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modal-deck-title">Nueva Baraja</h3>
+        <button class="modal-close-btn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="deck-form">
+          <input type="hidden" id="form-deck-id">
+          <div class="form-group">
+            <label class="form-label" for="deck-title-input">Título de la Baraja</label>
+            <input type="text" class="form-control" id="deck-title-input" required placeholder="Ej. Fundamentos de Administración">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="deck-desc-input">Descripción</label>
+            <textarea class="form-control" id="deck-desc-input" placeholder="Breve resumen para saber de qué trata este tema."></textarea>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="deck-icon-input">Icono representativo</label>
+            <select class="form-control" id="deck-icon-input">
+              <option value="briefcase">Maletín (Empresa, Negocios)</option>
+              <option value="globe">Globo (Sostenibilidad, Cultura)</option>
+              <option value="trending-up">Gráfico (DOFA, Proyectos, Vester)</option>
+              <option value="book-open">Libro (Estudios generales)</option>
+            </select>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary modal-cancel-btn">Cancelar</button>
+        <button class="btn btn-primary" type="submit" form="deck-form">Guardar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Crear/Editar Tarjeta -->
+  <div class="modal-overlay" id="modal-card">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modal-card-title">Nueva Tarjeta</h3>
+        <button class="modal-close-btn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="card-form">
+          <input type="hidden" id="form-card-id">
+          <div class="form-group">
+            <label class="form-label" for="card-question-input">Pregunta o Concepto</label>
+            <textarea class="form-control" id="card-question-input" required placeholder="Escribe la pregunta o concepto clave a memorizar."></textarea>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="card-answer-input">Respuesta o Definición</label>
+            <textarea class="form-control" id="card-answer-input" required placeholder="Escribe la respuesta detallada, datos o explicación."></textarea>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary modal-cancel-btn">Cancelar</button>
+        <button class="btn btn-primary" type="submit" form="card-form">Guardar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Importar Baraja -->
+  <div class="modal-overlay" id="modal-import">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title">Importar Baraja</h3>
+        <button class="modal-close-btn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div style="margin-bottom: 20px; font-size: 13px; color: hsl(var(--text-secondary)); line-height: 1.4;">
+          Puedes importar una baraja pegando su código JSON exportado, o pegar una lista de preguntas y respuestas separadas por tabulación o una línea especial.
+        </div>
+        <form id="import-form">
+          <div class="form-group">
+            <label class="form-label" for="import-type">Formato de Importación</label>
+            <select class="form-control" id="import-type">
+              <option value="json">JSON de BrainFlip</option>
+              <option value="txt-tab">Texto simple (Pregunta [Tabulado / Flecha ->] Respuesta)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="import-data-input">Datos a Importar</label>
+            <textarea class="form-control" id="import-data-input" required placeholder='Paste JSON or text here...' style="height: 150px; font-family: monospace; font-size: 12px;"></textarea>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary modal-cancel-btn">Cancelar</button>
+        <button class="btn btn-primary" type="submit" form="import-form">Importar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- App Data and Main Scripts -->
+  <script src="decks-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
