@@ -208,6 +208,9 @@ document.addEventListener("DOMContentLoaded", () => {
       case "epidemiologia":
         headerTitle.textContent = "Epidemiología";
         break;
+      case "salud-publica":
+        headerTitle.textContent = "Salud Pública";
+        break;
       case "study":
         headerTitle.textContent = "Estudiando Flashcards";
         break;
@@ -244,13 +247,17 @@ document.addEventListener("DOMContentLoaded", () => {
   function renderDecks() {
     const dashboardGrid = document.getElementById("dashboard-decks-grid");
     const dashboardEpiGrid = document.getElementById("dashboard-epidemiologia-decks-grid");
+    const dashboardSaludGrid = document.getElementById("dashboard-salud-publica-decks-grid");
     const libraryGrid = document.getElementById("library-decks-grid");
     const epidemiologiaGrid = document.getElementById("epidemiologia-decks-grid");
-    
+    const saludPublicaGrid = document.getElementById("salud-publica-decks-grid");
+
     if (dashboardGrid) dashboardGrid.innerHTML = "";
     if (dashboardEpiGrid) dashboardEpiGrid.innerHTML = "";
+    if (dashboardSaludGrid) dashboardSaludGrid.innerHTML = "";
     if (libraryGrid) libraryGrid.innerHTML = "";
     if (epidemiologiaGrid) epidemiologiaGrid.innerHTML = "";
+    if (saludPublicaGrid) saludPublicaGrid.innerHTML = "";
 
     if (decks.length === 0) {
       const emptyHTML = `
@@ -262,6 +269,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (dashboardGrid) dashboardGrid.innerHTML = emptyHTML;
       if (libraryGrid) libraryGrid.innerHTML = emptyHTML;
       if (epidemiologiaGrid) epidemiologiaGrid.innerHTML = emptyHTML;
+      if (saludPublicaGrid) saludPublicaGrid.innerHTML = emptyHTML;
       return;
     }
 
@@ -299,6 +307,9 @@ document.addEventListener("DOMContentLoaded", () => {
       if (category === "epidemiologia") {
         if (dashboardEpiGrid) dashboardEpiGrid.insertAdjacentHTML("beforeend", cardHTML);
         if (epidemiologiaGrid) epidemiologiaGrid.insertAdjacentHTML("beforeend", cardHTML);
+      } else if (category === "salud-publica") {
+        if (dashboardSaludGrid) dashboardSaludGrid.insertAdjacentHTML("beforeend", cardHTML);
+        if (saludPublicaGrid) saludPublicaGrid.insertAdjacentHTML("beforeend", cardHTML);
       } else {
         if (dashboardGrid) dashboardGrid.insertAdjacentHTML("beforeend", cardHTML);
         if (libraryGrid) libraryGrid.insertAdjacentHTML("beforeend", cardHTML);
@@ -324,6 +335,12 @@ document.addEventListener("DOMContentLoaded", () => {
     }
     if (epidemiologiaGrid && epidemiologiaGrid.children.length === 0) {
       epidemiologiaGrid.innerHTML = emptyStateHTML("No hay barajas de epidemiología", "No se encontraron barajas registradas en esta categoría.");
+    }
+    if (dashboardSaludGrid && dashboardSaludGrid.children.length === 0) {
+      dashboardSaludGrid.innerHTML = emptyStateHTML("No hay barajas de salud pública", "Pronto se cargarán nuevos contenidos.");
+    }
+    if (saludPublicaGrid && saludPublicaGrid.children.length === 0) {
+      saludPublicaGrid.innerHTML = emptyStateHTML("No hay barajas de salud pública", "No se encontraron barajas registradas en esta categoría.");
     }
 
     // Attach click listeners to all dynamically created buttons

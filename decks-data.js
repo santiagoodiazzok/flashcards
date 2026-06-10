@@ -1242,5 +1242,1086 @@ window.INITIAL_DECKS = [
         "answer": "Plan elaborado por el propietario bajo asesoría de un médico veterinario para implementar medidas de bioseguridad, desinfección y erradicar la enfermedad del predio."
       }
     ]
+  },
+  {
+    "id": "deck-10-pba-bovinos",
+    "title": "Sacrificio y Faenado de Bovinos (PBA)",
+    "description": "Proceso de beneficio bovino en Planta (INVIMA): inspección ante mortem, secuencia de faenado, evisceración, MER, inspección operatoria y cadena de frío. Decreto 1500/2007, Res. 240/2013.",
+    "icon": "activity",
+    "category": "salud-publica",
+    "cards": [
+      {
+        "id": "d10-c1",
+        "question": "¿Qué entidad ejerce la inspección, vigilancia y control (IVC) en las plantas de beneficio animal en Colombia?",
+        "answer": "El INVIMA (Instituto Nacional de Vigilancia de Medicamentos y Alimentos), adscrito al Ministerio de Salud y Protección Social."
+      },
+      {
+        "id": "d10-c2",
+        "question": "¿Cuáles son los dos objetivos clave de la inspección ante mortem en bovinos?",
+        "answer": "1. Identificar animales específicos que requieren inspección post mortem detallada.\n2. Ejercer vigilancia de enfermedades de notificación obligatoria."
+      },
+      {
+        "id": "d10-c3",
+        "question": "¿En qué tres áreas se divide la sala de sacrificio y faenamiento?",
+        "answer": "• Área de insensibilización y sangría (área sucia).\n• Área intermedia o de procesamiento.\n• Área de terminación y salida (área limpia)."
+      },
+      {
+        "id": "d10-c4",
+        "question": "¿Cuál es la secuencia básica del sacrificio y faenado de bovinos?",
+        "answer": "Insensibilización → Izado → Sangría → Separación de cabeza y manos (anudado de esófago) → Separación de patas (anudado y embolsado de recto) → Transferencia → Desuello → Corte del esternón → Evisceración."
+      },
+      {
+        "id": "d10-c5",
+        "question": "¿Por qué se realiza el anudado del esófago durante el faenado?",
+        "answer": "Para prevenir la diseminación de ingesta (contenido ruminal) hacia la canal, asegurando una evisceración sin contaminación. Es esencial en el control de la contaminación."
+      },
+      {
+        "id": "d10-c6",
+        "question": "¿Cuál es el propósito del anudado y embolsado del recto?",
+        "answer": "Aislar el recto para detener la diseminación de materia fecal desde el recto hacia la canal durante la evisceración."
+      },
+      {
+        "id": "d10-c7",
+        "question": "¿En cuánto tiempo posterior a la sangría debe realizarse la evisceración?",
+        "answer": "Antes de 30 minutos post sangrado, para evitar el deterioro y la migración de microorganismos del tracto digestivo a los tejidos."
+      },
+      {
+        "id": "d10-c8",
+        "question": "¿Qué precauciones busca la evisceración para evitar contaminación de la canal?",
+        "answer": "Prevenir la descarga de material del esófago, rumen, intestinos, recto, vesícula biliar, vejiga urinaria, útero y ubre."
+      },
+      {
+        "id": "d10-c9",
+        "question": "¿Qué se debe hacer durante el corte de la cabeza en el faenado?",
+        "answer": "Evitar el derrame del contenido digestivo, evitar la contaminación de la canal y retirar la piel correctamente."
+      },
+      {
+        "id": "d10-c10",
+        "question": "¿Qué es el MER y qué se hace con él durante la inspección?",
+        "answer": "El Material Específico de Riesgo (p. ej. médula espinal). Debe eliminarse de la canal como medida de prevención de Encefalopatía Espongiforme Bovina (EEB)."
+      },
+      {
+        "id": "d10-c11",
+        "question": "¿Qué se evalúa en la inspección de la cabeza?",
+        "answer": "Se realiza lavado a presión por tráquea y nariz para eliminar restos de sangre y contaminantes, y se inspeccionan los ganglios linfáticos correspondientes. Se enumera de forma correlativa con la canal."
+      },
+      {
+        "id": "d10-c12",
+        "question": "¿Por qué se enumeran de forma correlativa las cabezas y las canales?",
+        "answer": "Para mantener la trazabilidad e identidad: si se halla una lesión en la cabeza o vísceras, se puede asociar a su canal correspondiente y emitir el dictamen adecuado."
+      },
+      {
+        "id": "d10-c13",
+        "question": "¿Cuáles son las fases finales de la inspección médico veterinaria operatoria?",
+        "answer": "Ubicación e inspección de ganglios, pesado y lavado de canales, tipificación cuando corresponda, e inspección del PCC de Tolerancia Cero (leche, ingesta, heces)."
+      },
+      {
+        "id": "d10-c14",
+        "question": "Menciona ejemplos de subproductos (no comestibles) que se obtienen del sacrificio bovino.",
+        "answer": "Sangre, pieles (cuero), residuos de vísceras y recortes, cebo, cálculos biliares, borlas de cola, cuernos y contenido ruminal."
+      },
+      {
+        "id": "d10-c15",
+        "question": "¿Cómo deben manejarse los productos cárnicos NO comestibles?",
+        "answer": "Su acopio, proceso y despacho debe realizarse de forma que no sean fuente de contaminación para los productos cárnicos comestibles."
+      },
+      {
+        "id": "d10-c16",
+        "question": "¿En qué cortes salen únicamente las canales de la planta?",
+        "answer": "En medias canales y cuartos de canal. Cualquier otro corte debe realizarse en el área de desposte."
+      },
+      {
+        "id": "d10-c17",
+        "question": "¿Cuál es la temperatura de refrigeración para la canal (centro de masa muscular)?",
+        "answer": "7 °C en el centro de la masa muscular de la canal."
+      },
+      {
+        "id": "d10-c18",
+        "question": "¿Cuál es la temperatura de refrigeración para productos cárnicos comestibles?",
+        "answer": "5 °C."
+      },
+      {
+        "id": "d10-c19",
+        "question": "¿Cuál es la temperatura de congelación de la carne y productos cárnicos?",
+        "answer": "-18 °C o menor, manteniendo la temperatura alcanzada."
+      },
+      {
+        "id": "d10-c20",
+        "question": "¿Cuál es la temperatura ambiente máxima de la sala de desposte?",
+        "answer": "10 °C como máximo."
+      },
+      {
+        "id": "d10-c21",
+        "question": "¿Cuál es la temperatura máxima de despacho para canales y vísceras?",
+        "answer": "10 °C (cumpliendo la cadena de frío y evitando contaminación)."
+      },
+      {
+        "id": "d10-c22",
+        "question": "¿Para qué tipo de canales deben existir instalaciones de frío independientes?",
+        "answer": "Para canales retenidas o sospechosas, separadas de las aprobadas, hasta que se emita el dictamen final."
+      },
+      {
+        "id": "d10-c23",
+        "question": "¿Para qué productos debe contar la planta con cuartos fríos separados?",
+        "answer": "Cabezas y patas, vísceras blancas y vísceras rojas (cada grupo por separado)."
+      },
+      {
+        "id": "d10-c24",
+        "question": "¿Qué condiciones de almacenamiento ordenado se exigen para conservar la inocuidad?",
+        "answer": "Separación de paredes, piso y techo; separación entre los productos; monitoreo y control de la temperatura, con registros de Tº por cada cuarto."
+      },
+      {
+        "id": "d10-c25",
+        "question": "¿Cuáles son las etapas de la fase de Terminación y Salida?",
+        "answer": "Acondicionamiento de la canal, refrigeración, desposte y despacho."
+      },
+      {
+        "id": "d10-c26",
+        "question": "¿Qué condición deben cumplir los contenedores con producto en proceso o terminado?",
+        "answer": "No deben tener contacto directo con el piso, para evitar contaminación cruzada."
+      }
+    ]
+  },
+  {
+    "id": "deck-11-tolerancia-cero",
+    "title": "Tolerancia Cero y Contaminación de Canales",
+    "description": "PCC de Tolerancia Cero: contaminación con materia fecal, ingesta y leche; límite crítico y desviación; fuentes y prevención de patógenos; inspección del bazo. Res. 240/2013.",
+    "icon": "sparkles",
+    "category": "salud-publica",
+    "cards": [
+      {
+        "id": "d11-c1",
+        "question": "¿Qué evalúa el Punto Crítico de Control (PCC) de Tolerancia Cero?",
+        "answer": "La contaminación visible de la canal con materia fecal, ingesta (contenido digestivo) o leche. Se aplica criterio de tolerancia CERO: no se admite contaminación visible."
+      },
+      {
+        "id": "d11-c2",
+        "question": "¿Qué contaminantes específicos vigila la Tolerancia Cero en canales y órganos?",
+        "answer": "Material fecal, orina, bilis, pelo, suciedad o materia extraña, leche e ingesta."
+      },
+      {
+        "id": "d11-c3",
+        "question": "Define 'Límite Crítico' en el contexto del control de inocuidad.",
+        "answer": "Es el criterio que diferencia la aceptabilidad o inaceptabilidad del proceso en una determinada fase (FAO, 1997)."
+      },
+      {
+        "id": "d11-c4",
+        "question": "Define 'Desviación' en el control de procesos.",
+        "answer": "Es la situación existente cuando un límite crítico es incumplido."
+      },
+      {
+        "id": "d11-c5",
+        "question": "¿En qué etapas del faenado se generan los puntos críticos de contaminación con materia fecal?",
+        "answer": "Principalmente durante el desollado (retiro de la piel) y la evisceración."
+      },
+      {
+        "id": "d11-c6",
+        "question": "¿Quién verifica el cumplimiento del PCC de Tolerancia Cero?",
+        "answer": "El inspector oficial (médico veterinario), mediante verificación de la contaminación visible (evaluación cualitativa)."
+      },
+      {
+        "id": "d11-c7",
+        "question": "¿Qué resolución regula la inspección y el muestreo de canales?",
+        "answer": "La Resolución 240 de 2013 del Ministerio de Salud y Protección Social."
+      },
+      {
+        "id": "d11-c8",
+        "question": "Según el método de muestreo de canales, ¿cuántas unidades se muestrean para 251 a 500 animales?",
+        "answer": "7 unidades de canales."
+      },
+      {
+        "id": "d11-c9",
+        "question": "Según la tabla de muestreo: ¿cuántas canales se muestrean para 100 o menos, 101-250 y más de 500 animales?",
+        "answer": "• 100 o menos → 2 canales.\n• 101 a 250 → 4 canales.\n• Más de 500 → 11 canales."
+      },
+      {
+        "id": "d11-c10",
+        "question": "¿Cuáles son las principales fuentes de contaminación en los animales de abasto (origen)?",
+        "answer": "Sistemas intensivos de cría, animales portadores, piensos, agua y pastos, y el transporte a la planta de beneficio."
+      },
+      {
+        "id": "d11-c11",
+        "question": "¿En qué etapas del proceso en planta se origina la contaminación?",
+        "answer": "En los corrales, el sacrificio, el retiro de la piel (desollado) y la evisceración."
+      },
+      {
+        "id": "d11-c12",
+        "question": "Menciona otras fuentes de contaminación distintas al animal en la planta.",
+        "answer": "Paredes, pisos, ambiente de trabajo, personal, cuchillos, ropa, equipos, nódulos linfáticos y el contacto entre canales."
+      },
+      {
+        "id": "d11-c13",
+        "question": "¿De qué factores depende la extensión de la contaminación de una canal?",
+        "answer": "Del diseño de la planta, la velocidad de la línea y la aplicación de las Buenas Prácticas de Manufactura (BPM)."
+      },
+      {
+        "id": "d11-c14",
+        "question": "¿Cuáles son las medidas de prevención de patógenos post mortem?",
+        "answer": "Aplicación de BPM, anudado y embolsado de recto, anudado de esófago, lavado de manos, y limpieza y desinfección de cuchillos."
+      },
+      {
+        "id": "d11-c15",
+        "question": "¿Qué tipo de víscera es el bazo y a qué grupo pertenece?",
+        "answer": "Es una víscera torácica del grupo de las vísceras rojas (junto con tráquea, esófago, pulmones, corazón, hígado y páncreas)."
+      },
+      {
+        "id": "d11-c16",
+        "question": "¿Cuáles son las funciones del bazo?",
+        "answer": "Función inmunológica, contribución a la formación de células sanguíneas (hematopoyesis) y almacenamiento sanguíneo."
+      },
+      {
+        "id": "d11-c17",
+        "question": "¿Cómo se realiza la inspección del bazo?",
+        "answer": "Por examen visual y palpación de toda su extensión; se examina e incide el ganglio esplénico y se hace un pequeño corte para observar el parénquima."
+      },
+      {
+        "id": "d11-c18",
+        "question": "¿Cuál es la lesión más frecuente del bazo y cómo se manifiesta?",
+        "answer": "La esplenomegalia (hipertrofia): el órgano se presenta aumentado de tamaño, friable, de color oscuro, apariencia ablandada, con aumento de la tensión capsular y redondeamiento de los bordes."
+      },
+      {
+        "id": "d11-c19",
+        "question": "¿En qué enfermedades es frecuente la esplenomegalia bovina?",
+        "answer": "Principalmente en Anaplasmosis y Babesiosis bovina, y también en bacteriemias y ciertas toxemias."
+      },
+      {
+        "id": "d11-c20",
+        "question": "¿Qué es el 'Mal de alturas' y qué órganos compromete?",
+        "answer": "Afección del ganado de tierra fría con dilatación aguda de los dos ventrículos cardíacos e hipertrofia del derecho, y congestión pasiva crónica de hígado y bazo. Se decomisan los órganos afectados."
+      },
+      {
+        "id": "d11-c21",
+        "question": "¿Qué es un hematoma esplénico y con qué se asocia?",
+        "answer": "Abultamiento que forma un coágulo sanguíneo en el tejido del bazo. Se asocia a traumatismos (topeteo por animales con cuernos) o defectos de coagulación."
+      },
+      {
+        "id": "d11-c22",
+        "question": "Según la Resolución 240/2013 (Art. 61), ¿qué dictamen reciben los abscesos traumáticos del bazo o abscesos embólicos hepáticos?",
+        "answer": "Decomiso total de la canal y los órganos (para incineración o uso industrial, si lo determina el inspector oficial)."
+      },
+      {
+        "id": "d11-c23",
+        "question": "Menciona otras patologías detectables en la inspección post mortem bovina además de las del bazo.",
+        "answer": "Leucosis, tuberculosis (TBC), carbón bacteridiano, endocarditis, salmonelosis y reticulopericarditis traumática."
+      },
+      {
+        "id": "d11-c24",
+        "question": "¿Qué herramientas o métodos complementan la verificación de la inspección?",
+        "answer": "Inspección de canal caliente, inspección de canal fría, muestreos microbiológicos, control del personal y uso de timbre."
+      },
+      {
+        "id": "d11-c25",
+        "question": "¿Qué problema de contaminación se asocia al corte de la médula espinal con instrumentos sucios?",
+        "answer": "Contaminación con proteínas de origen nervioso; por ello es esencial el lavado y desinfección de instrumentos entre canales."
+      }
+    ]
+  },
+  {
+    "id": "deck-12-insensibilizacion-cerdos",
+    "title": "Insensibilización y Bienestar en Cerdos",
+    "description": "Aturdimiento porcino: objetivo, box de aturdido, aturdimiento eléctrico (sistemas de 2 y 3 puntos), CO2, problemas frecuentes, defectos PSE/DFD y medición de magro.",
+    "icon": "activity",
+    "category": "salud-publica",
+    "cards": [
+      {
+        "id": "d12-c1",
+        "question": "¿Cuál es el objetivo de la insensibilización (aturdimiento) del animal?",
+        "answer": "Lograr una pérdida profunda de la conciencia, evitando cualquier sufrimiento durante el desangrado. Además facilita el proceso y brinda seguridad al operario."
+      },
+      {
+        "id": "d12-c2",
+        "question": "¿Qué características debe tener el cajón de aturdimiento (box de aturdido)?",
+        "answer": "Material sanitario (acero inoxidable), suelo antideslizante y puerta con compresor."
+      },
+      {
+        "id": "d12-c3",
+        "question": "¿Cuáles son los principales métodos de insensibilización en cerdos?",
+        "answer": "Aturdimiento eléctrico (electronarcosis) y la insensibilización por gases (CO2)."
+      },
+      {
+        "id": "d12-c4",
+        "question": "¿En qué principio se basa el aturdimiento eléctrico?",
+        "answer": "En transmitir corriente suficiente a través del cerebro para interrumpir su actividad normal, dejando al animal inmediatamente inconsciente e incapaz de sentir dolor."
+      },
+      {
+        "id": "d12-c5",
+        "question": "¿Cómo se produce la disfunción cerebral en el aturdimiento eléctrico?",
+        "answer": "Se colocan electrodos a ambos lados de la cabeza y la corriente fluye a través del cerebro, dañando su actividad eléctrica regular."
+      },
+      {
+        "id": "d12-c6",
+        "question": "¿Por qué el equipo de insensibilización debe tener un dispositivo indicador visible?",
+        "answer": "Para que el operador controle el paso de corriente y registre los parámetros eléctricos de cada animal según su tamaño, peso y especie."
+      },
+      {
+        "id": "d12-c7",
+        "question": "¿Qué parámetros usa el sistema eléctrico de SÓLO CABEZA (dos puntos)?",
+        "answer": "Induce insensibilidad reversible usando 1,30 amperios durante 1 a 3 segundos y un máximo de 50 Hz (EFSA, 2013)."
+      },
+      {
+        "id": "d12-c8",
+        "question": "En el sistema de sólo cabeza, ¿en cuánto tiempo debe ocurrir el sangrado?",
+        "answer": "Antes de 15 segundos tras la insensibilización, para que el animal no recupere la sensibilidad antes de la muerte cerebral (por ser reversible)."
+      },
+      {
+        "id": "d12-c9",
+        "question": "¿En qué consiste el sistema de TRES PUNTOS (cabeza-pecho / cabeza-dorso)?",
+        "answer": "Incluye un electrodo adicional que se acciona después de los dos puntos de la cabeza, ubicado sobre el corazón o sobre la columna vertebral, causando un paro cardiaco inmediato."
+      },
+      {
+        "id": "d12-c10",
+        "question": "¿Qué ventaja tiene el sistema de tres puntos frente al de sólo cabeza?",
+        "answer": "Al provocar paro cardiaco inmediato, la insensibilización es irreversible, eliminando el riesgo de recuperación de la sensibilidad antes de la muerte."
+      },
+      {
+        "id": "d12-c11",
+        "question": "Menciona problemas frecuentes del uso de la electronarcosis.",
+        "answer": "Pedaleo regular, fracturas de huesos (costillas, espinazo, pelvis), mal sangrado, arqueo al ser izado, bajo rendimiento de canal (merma), petequias en pulmones y musculatura, y acúmulo de sangre en órganos."
+      },
+      {
+        "id": "d12-c12",
+        "question": "¿Qué defectos de coloración de la musculatura pueden producirse por mala insensibilización?",
+        "answer": "PSE (Pálida, Suave/Blanda y Exudativa) y DFD (Oscura, Firme y Seca - Dark, Firm, Dry)."
+      },
+      {
+        "id": "d12-c13",
+        "question": "¿Por qué aparecen petequias en pulmones y musculatura tras la electronarcosis?",
+        "answer": "Por la ruptura de vasos sanguíneos (en costillar y perniles) causada por las contracciones musculares violentas durante el aturdimiento."
+      },
+      {
+        "id": "d12-c14",
+        "question": "¿Cuál es un método alternativo de insensibilización por gases?",
+        "answer": "La insensibilización por CO2 (dióxido de carbono), por inmersión del animal en una atmósfera con alta concentración del gas."
+      },
+      {
+        "id": "d12-c15",
+        "question": "¿Dónde y cómo se mide la grasa dorsal (magro) en cerdos?",
+        "answer": "En el punto entre la última y penúltima costilla (10ª y 11ª), a 5 cm de la columna vertebral."
+      },
+      {
+        "id": "d12-c16",
+        "question": "¿Qué se debe hacer si se observa presencia de materia fecal sobre la canal?",
+        "answer": "Aplicar acciones correctivas (retiro de la contaminación visible) bajo el criterio de Tolerancia Cero, sin permitir que llegue al producto final."
+      }
+    ]
+  },
+  {
+    "id": "deck-13-postmortem-porcinos",
+    "title": "Inspección Post Mortem en Porcinos",
+    "description": "Decomisos según Resolución 240/2013 y principales alteraciones post mortem del cerdo: edema, hemorragias, parasitosis, torsión de colon y úlceras esófago-gástricas.",
+    "icon": "book-open",
+    "category": "salud-publica",
+    "cards": [
+      {
+        "id": "d13-c1",
+        "question": "¿Qué resolución regula los decomisos en la inspección post mortem de porcinos?",
+        "answer": "La Resolución 240 de 2013 del Ministerio de Salud y Protección Social (MSPS)."
+      },
+      {
+        "id": "d13-c2",
+        "question": "¿Cuál es el objetivo de la inspección post mortem en porcinos?",
+        "answer": "Examinar las canales y vísceras para detectar lesiones o alteraciones patológicas, emitir un dictamen sobre su inocuidad/salubridad y determinar su destino (apto, decomiso parcial o total)."
+      },
+      {
+        "id": "d13-c3",
+        "question": "¿Qué es un edema como alteración post mortem en el porcino?",
+        "answer": "Acumulación anormal de líquido en los tejidos o cavidades corporales, observable como infiltración serosa o tumefacción del tejido."
+      },
+      {
+        "id": "d13-c4",
+        "question": "¿Qué representan las hemorragias halladas en la canal porcina?",
+        "answer": "Extravasación de sangre en tejidos u órganos; pueden indicar traumatismos, mala insensibilización, septicemias o trastornos de la coagulación."
+      },
+      {
+        "id": "d13-c5",
+        "question": "¿Qué parásito intestinal del cerdo se menciona como hallazgo post mortem?",
+        "answer": "Macracanthorhynchus hirudinaceus (acantocéfalo del cerdo), que se fija a la pared intestinal causando lesiones."
+      },
+      {
+        "id": "d13-c6",
+        "question": "¿Qué es la melanosis como hallazgo en la inspección?",
+        "answer": "Pigmentación oscura (depósito de melanina) en órganos o tejidos. Suele ser un hallazgo incidental que motiva el decomiso del órgano afectado por razones estéticas/comerciales."
+      },
+      {
+        "id": "d13-c7",
+        "question": "¿Qué es la osteocondritis dissecans?",
+        "answer": "Alteración del desarrollo del cartílago articular en la que un fragmento de cartílago (y hueso subcondral) se separa de la superficie articular."
+      },
+      {
+        "id": "d13-c8",
+        "question": "¿Qué importancia tiene hallar una torsión de colon en la inspección?",
+        "answer": "Es una alteración digestiva aguda (vólvulo) que causa congestión, isquemia y muerte; explica hallazgos de hemorragia y compromiso intestinal en la canal."
+      },
+      {
+        "id": "d13-c9",
+        "question": "¿Qué son las úlceras esófago-gástricas en el cerdo?",
+        "answer": "Lesiones erosivas/ulcerativas en la región esófago-gástrica del estómago, frecuentes en cerdos de engorde y asociadas a factores de manejo y alimentación."
+      },
+      {
+        "id": "d13-c10",
+        "question": "Para los decomisos de PULMÓN, ¿qué tipo de hallazgos motivan el decomiso del órgano?",
+        "answer": "Lesiones como neumonías, congestión, aspiración de sangre o contenido durante el sacrificio, abscesos y adherencias pleurales; se decomisa el órgano afectado según la Res. 240/2013."
+      },
+      {
+        "id": "d13-c11",
+        "question": "¿Qué se observa y se incide en el examen de vísceras rojas del cerdo?",
+        "answer": "Se examina corazón, pulmones, hígado y bazo verificando aspecto, color, forma, tamaño y consistencia, con palpación o incisión según el caso."
+      },
+      {
+        "id": "d13-c12",
+        "question": "¿Qué diferencia un decomiso total de un decomiso parcial?",
+        "answer": "El decomiso parcial retira sólo el órgano o parte afectada (ej. un pulmón con lesión); el decomiso total condena toda la canal y vísceras (ej. procesos generalizados o septicémicos)."
+      }
+    ]
+  },
+  {
+    "id": "deck-14-aves-presacrificio",
+    "title": "Inspección de Aves I – Presacrificio y Antemortem",
+    "description": "Producción de pollo de engorde, manejo presacrificio (ayuno, captura, transporte, espera), inspección antemortem, aves sospechosas, lesiones y dictamen.",
+    "icon": "activity",
+    "category": "salud-publica",
+    "cards": [
+      {
+        "id": "d14-c1",
+        "question": "¿Qué es un pollo de engorde (broiler)?",
+        "answer": "Variedad de aves desarrollada específicamente para la obtención de carne; tanto machos como hembras se sacrifican. Buscan producción eficiente con excelentes conversiones alimenticias."
+      },
+      {
+        "id": "d14-c2",
+        "question": "¿A qué edad y peso se sacrifica el pollo de engorde en Colombia?",
+        "answer": "Entre 35 y 42 días, con un peso de 1.300 a 2.200 gramos."
+      },
+      {
+        "id": "d14-c3",
+        "question": "¿Las aves de carne en Colombia corresponden a razas o a líneas genéticas?",
+        "answer": "A líneas genéticas (híbridos) más que a razas. Las más usadas son Ross® (Aviagen) y Cobb® (Cobbvantress)."
+      },
+      {
+        "id": "d14-c4",
+        "question": "¿Por qué es crucial el manejo previo al sacrificio (presacrificio)?",
+        "answer": "Porque es uno de los factores determinantes para reducir la mortalidad y los defectos de la canal; la recogida, enjaulado, condiciones ambientales y tiempo de transporte son las mayores preocupaciones."
+      },
+      {
+        "id": "d14-c5",
+        "question": "¿Cuánto tiempo antes se programa la recogida y cuál es el ayuno recomendado?",
+        "answer": "Se programa 12 a 24 horas antes. La suspensión de alimento es de 8 a 12 horas, evitando la contaminación de la canal."
+      },
+      {
+        "id": "d14-c6",
+        "question": "¿Por qué se mantiene la disposición de agua durante el ayuno presacrificio?",
+        "answer": "Para limpiar el contenido intestinal y aumentar la velocidad de tránsito; el vaciado intestinal toma de 4 a 6 horas."
+      },
+      {
+        "id": "d14-c7",
+        "question": "¿Qué consecuencias tiene el sobreayuno o el ayuno insuficiente?",
+        "answer": "Repercuten negativamente en el rendimiento de la canal: ayuno insuficiente aumenta el riesgo de contaminación por contenido intestinal; el sobreayuno reduce peso y rendimiento."
+      },
+      {
+        "id": "d14-c8",
+        "question": "¿Cuáles son los dos sistemas de recogida y captura de aves?",
+        "answer": "Recogida a mano (manual, no automatizada) y recogida sistematizada/mecánica (captura mecánica)."
+      },
+      {
+        "id": "d14-c9",
+        "question": "¿Cuántas aves por hora puede capturar y enjaular el sistema sistematizado?",
+        "answer": "Hasta 6.000 aves/hora utilizando dos personas."
+      },
+      {
+        "id": "d14-c10",
+        "question": "¿Qué porcentaje de lesiones causa la captura y a qué se deben los hematomas en pechuga?",
+        "answer": "La captura causa lesiones de todo tipo en cerca del 7% de los animales; el 90% de los hematomas en pechuga se deben a golpes y compresión por amontonamiento durante una recogida poco cuidadosa."
+      },
+      {
+        "id": "d14-c11",
+        "question": "Menciona los efectos adversos de la recogida y el transporte.",
+        "answer": "Equimosis, fracturas, dislocación de articulaciones, hematomas y moretones (principalmente en pechugas y alas), llegando hasta la muerte."
+      },
+      {
+        "id": "d14-c12",
+        "question": "¿Cuál es el tiempo máximo de espera de las aves en la planta de beneficio (PBA)?",
+        "answer": "No debe exceder más de dos horas desde la llegada hasta subir a las líneas de sacrificio."
+      },
+      {
+        "id": "d14-c13",
+        "question": "¿Qué medidas de bienestar se aplican en la zona de espera de la planta?",
+        "answer": "Líneas de nebulizadores alternadas con líneas de ventiladores, para controlar la temperatura y el estrés de las aves."
+      },
+      {
+        "id": "d14-c14",
+        "question": "¿Qué es la inspección antemortem en aves?",
+        "answer": "Todo procedimiento o prueba efectuada por un inspector oficial a los animales o lotes vivos que van a ingresar al sacrificio, para emitir un dictamen sobre su salubridad y destino."
+      },
+      {
+        "id": "d14-c15",
+        "question": "¿Dónde puede realizarse la inspección antemortem de las aves?",
+        "answer": "En la explotación (con certificado de un médico veterinario) o en la planta (área de recepción y sacrificio)."
+      },
+      {
+        "id": "d14-c16",
+        "question": "¿Cuáles son los objetivos de la inspección antemortem?",
+        "answer": "Detectar enfermedades transmisibles al hombre o animales, identificar carne impropia para consumo, comprobar que no estén fatigadas, prevenir contaminación de locales/equipo/personal y obtener información para la inspección post mortem."
+      },
+      {
+        "id": "d14-c17",
+        "question": "Menciona signos de aves sospechosas de enfermedad (cabeza/respiratorio).",
+        "answer": "Plumas erizadas y sucias, hinchazón alrededor de cabeza y ojos, descarga de líquidos en ojos y fosas nasales, edema de barbillas, cambios de color en cresta y barbillas, jadeo, estertores y estornudos."
+      },
+      {
+        "id": "d14-c18",
+        "question": "Menciona signos neurológicos y generales de aves sospechosas.",
+        "answer": "Tortícolis o cuellos torcidos, cojeras y caídas, emaciación extrema, falta de vigor, diarreas o suciedad alrededor de la cloaca, ascitis y fiebre."
+      },
+      {
+        "id": "d14-c19",
+        "question": "¿Qué es la pododermatitis plantar en aves?",
+        "answer": "Lesión inflamatoria en la planta de las patas (almohadilla plantar) asociada a malas condiciones de cama y humedad; es un indicador de bienestar animal."
+      },
+      {
+        "id": "d14-c20",
+        "question": "¿Qué indica la ascitis en un ave?",
+        "answer": "Fluido acumulado en la cavidad abdominal, con congestión del hígado y de los músculos; suele asociarse a fallo cardiaco/síndrome ascítico."
+      },
+      {
+        "id": "d14-c21",
+        "question": "¿Cuáles son los posibles dictámenes de la inspección antemortem en aves?",
+        "answer": "1. Sacrificio sin restricción.\n2. Sacrificio con restricción (precauciones especiales para sospechosos o identificados con enfermedad).\n3. No apto para consumo humano (aves muertas o con enfermedad/defecto)."
+      },
+      {
+        "id": "d14-c22",
+        "question": "¿Qué es la inspección post mortem en aves?",
+        "answer": "Todo procedimiento efectuado por un inspector oficial a todas las partes pertinentes de los animales sacrificados, para emitir un dictamen sobre su inocuidad, salubridad y destino."
+      }
+    ]
+  },
+  {
+    "id": "deck-15-aves-planta",
+    "title": "Inspección de Aves II – Planta, Áreas y Definiciones",
+    "description": "Requisitos de instalaciones y equipos en plantas de beneficio de aves: definiciones clave, áreas del proceso (escaldado, evisceración, chiller), cadena de frío y transporte. Res. 4287/2007, Res. 241 y 242/2013.",
+    "icon": "book-open",
+    "category": "salud-publica",
+    "cards": [
+      {
+        "id": "d15-c1",
+        "question": "¿Qué resoluciones regulan los requisitos de instalaciones y equipos de las plantas de aves?",
+        "answer": "La Resolución 4287 de 2007 y las Resoluciones 241 y 242 de 2013."
+      },
+      {
+        "id": "d15-c2",
+        "question": "¿Cuál es el límite de sacrificio de una Planta de Beneficio especial de aves?",
+        "answer": "Máximo 3.000 aves por día."
+      },
+      {
+        "id": "d15-c3",
+        "question": "¿Qué se considera 'apéndices comestibles' en aves?",
+        "answer": "El pescuezo, la cabeza y las patas sin cutícula."
+      },
+      {
+        "id": "d15-c4",
+        "question": "¿Qué es la Carne Separada Mecánicamente (CSM)?",
+        "answer": "Producto que se obtiene separando la carne de los huesos después del deshuesado, mediante medios mecánicos que causan pérdida o modificación de la estructura de la fibra muscular."
+      },
+      {
+        "id": "d15-c5",
+        "question": "¿Qué es la cutícula en las aves?",
+        "answer": "Capa que cubre el pico, las patas del ave y el interior de la molleja."
+      },
+      {
+        "id": "d15-c6",
+        "question": "¿Qué es el escaldado?",
+        "answer": "Proceso de inmersión del cuerpo del ave en agua caliente para dilatar el folículo y facilitar la remoción de plumas y cutícula, sin generar cocción ni alterar las propiedades organolépticas."
+      },
+      {
+        "id": "d15-c7",
+        "question": "¿Qué es el enfriador o chiller?",
+        "answer": "Equipo empleado para bajar la temperatura de las canales evitando su deterioro microbiológico."
+      },
+      {
+        "id": "d15-c8",
+        "question": "¿Qué órganos componen las vísceras rojas en aves?",
+        "answer": "Corazón, pulmones, hígado, bazo, riñones y molleja."
+      },
+      {
+        "id": "d15-c9",
+        "question": "¿Qué componen las vísceras blancas en aves?",
+        "answer": "El conjunto del tracto digestivo: buche, esófago, páncreas y los intestinos grueso y delgado."
+      },
+      {
+        "id": "d15-c10",
+        "question": "¿Qué se entiende por menudencias (productos cárnicos comestibles)?",
+        "answer": "Conjunto de vísceras rojas (hígado, molleja, corazón) y apéndices comestibles (cabeza, pescuezo desprovisto de tráquea y esófago, y patas)."
+      },
+      {
+        "id": "d15-c11",
+        "question": "¿Qué es el sacrificio de emergencia en aves?",
+        "answer": "Beneficio necesario de un ave o lote que sufrió lesión o tiene una condición físico-clínica que, aunque no exige el decomiso total, podría deteriorar la carne si no se sacrifica de inmediato."
+      },
+      {
+        "id": "d15-c12",
+        "question": "¿Qué es el desprese?",
+        "answer": "Operación por la cual las canales de aves se fraccionan en diferentes cortes."
+      },
+      {
+        "id": "d15-c13",
+        "question": "Enumera las áreas/etapas principales del proceso en una planta de aves.",
+        "answer": "1. Recepción y sacrificio. 2. Escaldado y desplume. 3. Evisceración. 4. Enfriamiento y empaque. 5. Desprese y empaque. 6. Almacenamiento y congelación. 7. Despachos."
+      },
+      {
+        "id": "d15-c14",
+        "question": "¿Qué operaciones se realizan en el Área de Recepción y Sacrificio?",
+        "answer": "Recepción, descargue, colgado, insensibilizado, sacrificio, desangre e inspección antemortem de las aves."
+      },
+      {
+        "id": "d15-c15",
+        "question": "¿Cuánto debe durar el sangrado y cuándo debe ocurrir la muerte respecto al escaldado?",
+        "answer": "El sangrado dura aproximadamente 90 segundos, y la muerte del ave debe ocurrir antes del escaldado."
+      },
+      {
+        "id": "d15-c16",
+        "question": "¿Cuál es el ayuno registrado requerido para el sacrificio de aves?",
+        "answer": "De 6 a 12 horas."
+      },
+      {
+        "id": "d15-c17",
+        "question": "Menciona las operaciones mínimas del área de evisceración.",
+        "answer": "Transferencia o cambio de línea, corte y extracción de la cloaca, corte del abdomen, extracción del paquete visceral, separación de vísceras rojas y blancas, extracción de molleja (con remoción de cutícula), pulmones, buche, tráquea, inspección y lavado de la canal."
+      },
+      {
+        "id": "d15-c18",
+        "question": "¿Hasta qué temperatura debe descender la canal en el área de enfriamiento?",
+        "answer": "Hasta máximo 4 °C (la canal y las menudencias). El área de enfriamiento se mantiene a 12 °C."
+      },
+      {
+        "id": "d15-c19",
+        "question": "¿Qué porcentaje de hidratación se admite en el proceso de enfriado (chiller)?",
+        "answer": "Hasta 13% de hidratación."
+      },
+      {
+        "id": "d15-c20",
+        "question": "¿Cuáles son las temperaturas de almacenamiento y congelación en aves?",
+        "answer": "Almacenamiento refrigerado de -2 a 4 °C; congelación a menos de -18 °C."
+      },
+      {
+        "id": "d15-c21",
+        "question": "¿Qué información mínima debe incluir el rótulo del empaque?",
+        "answer": "Condiciones de conservación del producto, fecha de vencimiento e identificación de la planta de beneficio de la que procede."
+      },
+      {
+        "id": "d15-c22",
+        "question": "¿Qué requisitos debe cumplir el transporte del producto final?",
+        "answer": "Autorización sanitaria, mantenimiento de la cadena de frío, documentos que certifiquen el producto, canastillas de material sanitario sin contacto con el piso, vehículos isotermos y refrigerados, y separación física entre productos."
+      },
+      {
+        "id": "d15-c23",
+        "question": "¿Qué características debe tener la oficina de inspección oficial en la planta?",
+        "answer": "Uso exclusivo de los inspectores oficiales, con equipo de cómputo para ingresar información al Sistema de Inspección Oficial, y acceso a servicios higiénicos completos con guardarropa y ducha con agua fría y caliente."
+      },
+      {
+        "id": "d15-c24",
+        "question": "¿Qué decreto regula aspectos del transporte del producto final cárnico?",
+        "answer": "El Decreto 1500 de 2007."
+      }
+    ]
+  },
+  {
+    "id": "deck-16-aves-ivc-haccp",
+    "title": "Inspección de Aves III – IVC, Decomisos y HACCP",
+    "description": "Inspección ante y post mortem en planta de aves (Res. 242/2013), dictámenes, decomisos, patologías (colibacilosis, ascitis, septicemia), Tolerancia Cero y sistema HACCP con sus 7 principios y PCC.",
+    "icon": "sparkles",
+    "category": "salud-publica",
+    "cards": [
+      {
+        "id": "d16-c1",
+        "question": "¿Qué resolución regula la inspección ante y post mortem en plantas de beneficio de aves?",
+        "answer": "La Resolución 242 de 2013."
+      },
+      {
+        "id": "d16-c2",
+        "question": "Según el Art. 43 de la Res. 242/2013, ¿de quién es responsabilidad la inspección preliminar?",
+        "answer": "Es responsabilidad de la planta de beneficio realizar una inspección ante y post mortem preliminar, para identificar condiciones sanitarias que afecten la inocuidad y obtener el dictamen oficial."
+      },
+      {
+        "id": "d16-c3",
+        "question": "¿Cuáles son los dictámenes de la inspección antemortem al lote vivo (Res. 242/2013)?",
+        "answer": "Beneficio sin restricción, beneficio con precauciones, sacrificio de emergencia, aplazamiento y decomiso (no apto)."
+      },
+      {
+        "id": "d16-c4",
+        "question": "¿Cuándo se aplica el dictamen de 'aplazamiento' en aves?",
+        "answer": "Cuando falta tiempo de ayuno o hay dudas que requieren espera antes de tomar una decisión definitiva."
+      },
+      {
+        "id": "d16-c5",
+        "question": "¿Cuándo se dictamina 'decomiso (no apto)' en la inspección antemortem?",
+        "answer": "Para aves muertas en el transporte o al arribo, o con enfermedad evidente."
+      },
+      {
+        "id": "d16-c6",
+        "question": "Menciona condiciones que motivan separar un ave como sospechosa/condenada en antemortem.",
+        "answer": "Plumas erizadas, inflamación de cabeza y ojos, fractura de granja, emaciación, caquexia, diarrea/acumulación fecal, síntomas nerviosos, lesiones de piel, edema de barbilla, secreciones, deshidratación y hematomas en más de un tercio del cuerpo."
+      },
+      {
+        "id": "d16-c7",
+        "question": "¿En qué área y momento se efectúa la inspección post mortem de aves?",
+        "answer": "Se realiza en el área de escaldado, después de que las aves pasan por la línea de colgado, escaldadora y desplumadora, mediante examen visual macroscópico de canales y vísceras."
+      },
+      {
+        "id": "d16-c8",
+        "question": "¿Cuáles son las cuatro fases de la inspección post mortem en aves?",
+        "answer": "1. Examen externo (superficies externas). 2. Examen de vísceras (corazón, hígado, molleja, bazo, intestinos). 3. Examen interno (cavidad torácica y abdominal). 4. Examen final (tras el enfriamiento y antes del empaque)."
+      },
+      {
+        "id": "d16-c9",
+        "question": "Menciona causas de decomiso detectadas en el examen externo de aves.",
+        "answer": "Caquexia, ascitis, sobre-escaldado, congestión, lesiones en piel, hígado graso, tumores, cianosis, sinovitis, contaminación, septicemia, pododermatitis, abscesos, mal sangrado, traumas, hematomas, aerosaculitis y celulitis."
+      },
+      {
+        "id": "d16-c10",
+        "question": "¿Qué hallazgos sugieren colibacilosis en la inspección de vísceras?",
+        "answer": "Perihepatitis y pericarditis (hígado y corazón con capa de color amarillo) y aerosaculitis (cavidad interna con capa amarilla), asociadas a infección por E. coli."
+      },
+      {
+        "id": "d16-c11",
+        "question": "¿Qué indica un punteado de color blanco en hígado o vísceras?",
+        "answer": "Septicemia por E. coli o salmonelosis."
+      },
+      {
+        "id": "d16-c12",
+        "question": "¿Qué es la pericarditis / hidropericardio en la inspección del corazón?",
+        "answer": "Corazón con capa de color amarillo y pericardio lleno de líquido (acumulación de exudado en el saco pericárdico)."
+      },
+      {
+        "id": "d16-c13",
+        "question": "¿Qué evalúa la inspección de Tolerancia Cero en aves?",
+        "answer": "La presencia de vísceras y la presencia de materia fecal en la canal (criterio de cero contaminación visible)."
+      },
+      {
+        "id": "d16-c14",
+        "question": "¿Qué es el sistema HACCP?",
+        "answer": "Una metodología sistemática y preventiva para abordar los peligros biológicos, químicos y físicos presentes en los alimentos, controlando los puntos críticos durante el proceso."
+      },
+      {
+        "id": "d16-c15",
+        "question": "¿Qué es un Punto Crítico de Control (PCC)?",
+        "answer": "Fase o etapa en la que puede aplicarse un control esencial para prevenir o eliminar un peligro de inocuidad, o reducirlo a un nivel aceptable."
+      },
+      {
+        "id": "d16-c16",
+        "question": "Define 'peligro' en el contexto del sistema HACCP.",
+        "answer": "Un agente o propiedad biológica, química y/o física presente en un alimento, o una condición de dicho alimento, que pueden ocasionar un efecto nocivo para la salud."
+      },
+      {
+        "id": "d16-c17",
+        "question": "Da ejemplos de peligros químicos y físicos en alimentos.",
+        "answer": "Químicos: antibióticos, aditivos, pesticidas, alérgenos, dioxinas, metales pesados, detergentes y sanitizantes. Físicos: vidrio, astillas de madera, metales, plásticos, piedras, hueso, espinas, joyas o cabello."
+      },
+      {
+        "id": "d16-c18",
+        "question": "Enuncia los 7 principios del sistema HACCP.",
+        "answer": "1. Realizar análisis de peligros. 2. Determinar los PCC. 3. Establecer límites críticos. 4. Establecer un sistema de vigilancia de los PCC. 5. Establecer medidas correctivas. 6. Establecer procedimientos de comprobación (verificación). 7. Establecer un sistema de documentación y registro."
+      },
+      {
+        "id": "d16-c19",
+        "question": "Menciona tres beneficios de implementar el sistema HACCP.",
+        "answer": "Reduce la necesidad de inspección del producto final, aumenta la confianza del consumidor (producto inocuo), facilita el cumplimiento legal, optimiza recursos y promueve el comercio internacional."
+      },
+      {
+        "id": "d16-c20",
+        "question": "En el empaque de pollo, ¿cuál es el límite operacional y el límite crítico de temperatura en el chiller?",
+        "answer": "Límite operacional: menor a 3,5 °C. Límite crítico: mayor a 4,0 °C."
+      },
+      {
+        "id": "d16-c21",
+        "question": "¿Cuál es la temperatura de refrigeración como PCC en el procesamiento de aves?",
+        "answer": "De -2 °C a 4 °C."
+      },
+      {
+        "id": "d16-c22",
+        "question": "¿Qué sustancias se monitorean como control en las líneas de chiller?",
+        "answer": "Ácido peracético (línea de chiller con tornillo) y cloro (líneas con paleteo), además de la temperatura en todos los chiller."
+      },
+      {
+        "id": "d16-c23",
+        "question": "¿Qué es la aerosaculitis y por qué motiva decomiso?",
+        "answer": "Inflamación de los sacos aéreos (cavidad interna con capa amarilla), generalmente por colibacilosis; indica un proceso infeccioso que compromete la inocuidad de la canal."
+      },
+      {
+        "id": "d16-c24",
+        "question": "¿A quién entrega el HACCP la responsabilidad y el control de la inocuidad?",
+        "answer": "A los fabricantes/manipuladores de alimentos, quienes adquieren interés en comprender y asegurar la inocuidad, renovando su motivación en el trabajo."
+      }
+    ]
+  },
+  {
+    "id": "deck-17-zoonosis",
+    "title": "Zoonosis y Salud Pública",
+    "description": "Concepto de zoonosis, normatividad colombiana (Decreto 780/2016, SIVIGILA), One Health, accidente por animal agresor (rabia, evento 300/APAPTVR), tipos de exposición y atención.",
+    "icon": "globe",
+    "category": "salud-publica",
+    "cards": [
+      {
+        "id": "d17-c1",
+        "question": "¿Qué es una zoonosis?",
+        "answer": "Enfermedad que, en condiciones naturales, se transmite de los animales vertebrados al hombre o viceversa."
+      },
+      {
+        "id": "d17-c2",
+        "question": "¿Cuál es el decreto vigente en Colombia sobre zoonosis y tenencia responsable de animales?",
+        "answer": "El Decreto 780 de 2016 (que derogó el Decreto 2257 de 1986). También aplican la Ley 9 de 1979 y el Plan Decenal de Salud Pública."
+      },
+      {
+        "id": "d17-c3",
+        "question": "Según el Decreto 780/2016, ¿es obligatorio suministrar información sobre zoonosis?",
+        "answer": "Sí, es obligatorio para todas las personas naturales o jurídicas residentes o establecidas en el territorio nacional, dentro de los términos de responsabilidad, clasificación, periodicidad, destino y claridad. Se reporta a SIVIGILA."
+      },
+      {
+        "id": "d17-c4",
+        "question": "¿Qué es el SIVIGILA?",
+        "answer": "El Sistema Nacional de Vigilancia en Salud Pública de Colombia, encargado de recolectar y analizar la notificación de eventos de interés en salud pública, incluidas las zoonosis."
+      },
+      {
+        "id": "d17-c5",
+        "question": "¿Qué medidas exige la norma para personas que trabajan en el manejo de animales?",
+        "answer": "Deben estar dotadas de equipo de protección adecuado y someterse a pruebas, exámenes y vacunación según el riesgo sanitario al que estén expuestas."
+      },
+      {
+        "id": "d17-c6",
+        "question": "Según Taylor (2012), ¿cuáles son competencias del médico veterinario en salud pública?",
+        "answer": "Prevención de riesgos al hombre, evaluación de la calidad de los alimentos y promoción de la protección ambiental (Promoción y Prevención), además de sensibilizar a los propietarios."
+      },
+      {
+        "id": "d17-c7",
+        "question": "¿Por qué las mordeduras por animales son un problema de salud pública?",
+        "answer": "Constituyen un grave problema mundial y nacional que afecta de manera transversal a niños y adultos de todas las edades y nivel socioeconómico, con daño físico, estético y riesgo de estrés postraumático."
+      },
+      {
+        "id": "d17-c8",
+        "question": "¿Qué tres elementos interactúan en los accidentes por animal agresor?",
+        "answer": "El lesionado, el animal y el ambiente."
+      },
+      {
+        "id": "d17-c9",
+        "question": "¿Qué tipo de herida provoca una mordedura y por qué es de alto riesgo de infección?",
+        "answer": "Una herida inciso-contusa con desgarro, muy sangrante y con alto grado de contaminación, por provenir de la boca (cavidad rica en patógenos aerobios y anaerobios)."
+      },
+      {
+        "id": "d17-c10",
+        "question": "¿Cuáles son los patógenos más comunes en las lesiones por mordedura?",
+        "answer": "Pasteurella spp., Staphylococcus spp. y Streptococcus spp."
+      },
+      {
+        "id": "d17-c11",
+        "question": "Según la OMS, ¿qué proporción de mordeduras causan perros y gatos?",
+        "answer": "Los perros causan del 60 al 80% de las mordeduras y los gatos del 20 al 30%. El 80% de las heridas son causadas por animales domésticos."
+      },
+      {
+        "id": "d17-c12",
+        "question": "¿Qué es el evento 300 / APAPTVR en la vigilancia colombiana?",
+        "answer": "La notificación de 'Accidente por Animal Potencialmente Transmisor del Virus de la Rabia' (APAPTVR), código 300 del SIVIGILA. Es uno de los eventos de mayor reporte al INS."
+      },
+      {
+        "id": "d17-c13",
+        "question": "¿Cuáles son los tres tipos de exposición rábica según el animal agresor y las lesiones?",
+        "answer": "No exposición, exposición leve y exposición grave."
+      },
+      {
+        "id": "d17-c14",
+        "question": "¿Qué se considera 'NO exposición' rábica?",
+        "answer": "Lesión por animal doméstico vacunado (perro/gato) con certificado vigente y observable; lesión por pequeños roedores; o consulta 10 o más días después de la agresión con el animal vivo y sano."
+      },
+      {
+        "id": "d17-c15",
+        "question": "¿Qué define una 'exposición leve' rábica?",
+        "answer": "Mordedura única en área cubierta del cuerpo (tronco, miembro superior o inferior) por perro/gato, o lamedura de piel lesionada o arañazo de un animal no observable, desconocido o callejero."
+      },
+      {
+        "id": "d17-c16",
+        "question": "¿Qué define una 'exposición grave' rábica?",
+        "answer": "Rabia confirmada por laboratorio; animal silvestre/salvaje; signos compatibles con rabia; mordedura múltiple en cabeza, cara, cuello o dedos; o contacto de mucosas/piel lesionada con saliva, cerebro o médula de sospechoso."
+      },
+      {
+        "id": "d17-c17",
+        "question": "¿Cuál es la atención inicial común a toda agresión por animal potencialmente rábico?",
+        "answer": "Lavar la herida con agua y jabón (3x3), evitar suturar (usar puntos de afrontamiento si es necesario), considerar toxoide tetánico y antibiótico, y diligenciar la ficha de notificación avisando al epidemiólogo."
+      },
+      {
+        "id": "d17-c18",
+        "question": "¿Cuál es el esquema de la vacuna antirrábica en exposición leve o grave?",
+        "answer": "5 dosis, aplicadas en los días 0, 3, 7, 14 y 30 (sujeto a actualización del esquema)."
+      },
+      {
+        "id": "d17-c19",
+        "question": "¿Qué tratamiento específico adicional se aplica en exposición GRAVE?",
+        "answer": "Inmunoglobulina/suero antirrábico (independiente del tiempo de la agresión): suero heterólogo 40 UI/kg o suero homólogo 20 UI/kg, considerando antihistamínicos previos, además del esquema de vacuna."
+      },
+      {
+        "id": "d17-c20",
+        "question": "¿Cuántos días se observa a un perro o gato agresor?",
+        "answer": "Se realizan observaciones (3 observaciones) hasta por 12 días para verificar si el animal desarrolla signos de rabia."
+      },
+      {
+        "id": "d17-c21",
+        "question": "¿Cómo se clasifican los perros deambulantes?",
+        "answer": "En cuatro categorías: doméstico, perro de cuadra (comunitario), semiferal y feral."
+      },
+      {
+        "id": "d17-c22",
+        "question": "¿Qué es un 'perro de cuadra' o comunitario?",
+        "answer": "Animal doméstico acogido, resguardado y alimentado por la comunidad; habita en la calle de forma permanente o es semidomiciliado, sin un tenedor específico que responda por él."
+      },
+      {
+        "id": "d17-c23",
+        "question": "¿Qué es un perro feral?",
+        "answer": "Aquel que nació en lugares apartados y no creó vínculo con los humanos, por lo que evita su presencia; muestra comportamiento similar al de sus ancestros silvestres y suele agruparse."
+      },
+      {
+        "id": "d17-c24",
+        "question": "¿Qué leyes regulan la tenencia y los animales agresores en Colombia?",
+        "answer": "La Ley 1801 de 2016 (Código de Policía), la Ley 2054 de 2020 y el Decreto 380 de 2022."
+      },
+      {
+        "id": "d17-c25",
+        "question": "Según el protocolo, ¿quién y cómo decide la eutanasia de un perro agresor sin propietario?",
+        "answer": "Un etólogo, mediante un protocolo de evaluación (peligrosidad, comportamiento, reincidencia); el resultado puede ser adopción o eutanasia, documentada mediante informe y acta."
+      },
+      {
+        "id": "d17-c26",
+        "question": "¿Qué entidades intervienen en la ruta de atención al paciente agredido?",
+        "answer": "Policía (aplicación de la Ley 1801), Secretaría de Salud (vigilancia del animal agresor, ficha de seguimiento, promoción y prevención) y Ambiente (recolección del canino agresor y tenencia en coso municipal)."
+      }
+    ]
+  },
+  {
+    "id": "deck-18-etas",
+    "title": "Enfermedades Transmitidas por Alimentos (ETA)",
+    "description": "Inocuidad, infecciones vs intoxicaciones alimentarias, principales agentes (Salmonella, E. coli O157:H7, Listeria, Clostridium botulinum, S. aureus), síntomas, origen y epidemiología de brotes en Colombia.",
+    "icon": "award",
+    "category": "salud-publica",
+    "cards": [
+      {
+        "id": "d18-c1",
+        "question": "¿Qué es la inocuidad de los alimentos y cuál es su objetivo?",
+        "answer": "Es la garantía de que un alimento no causará riesgos o daños al consumidor. Su objetivo es evitar la contaminación por peligros químicos, biológicos y físicos en cualquier etapa del proceso productivo."
+      },
+      {
+        "id": "d18-c2",
+        "question": "¿Qué es una ETA (Enfermedad Transmitida por Alimentos)?",
+        "answer": "Enfermedad causada por el consumo de alimentos o agua contaminados con microorganismos patógenos, sus toxinas, parásitos o sustancias químicas. Existen más de 200 enfermedades de este tipo."
+      },
+      {
+        "id": "d18-c3",
+        "question": "¿Cuál es la diferencia entre infección e intoxicación alimentaria?",
+        "answer": "La INFECCIÓN resulta de ingerir alimentos con microorganismos patógenos VIVOS (ej. Salmonella, Shigella, hepatitis A). La INTOXICACIÓN ocurre por TOXINAS ya formadas (por bacterias/mohos) o sustancias químicas presentes en el alimento."
+      },
+      {
+        "id": "d18-c4",
+        "question": "¿Qué son las toxiinfecciones mediadas por toxinas?",
+        "answer": "Enfermedades en las que el microorganismo ingerido se multiplica en el intestino y produce toxinas allí (mecanismo intermedio entre infección e intoxicación), como en Clostridium perfringens."
+      },
+      {
+        "id": "d18-c5",
+        "question": "¿Por qué las ETA son un creciente problema de salud pública?",
+        "answer": "Por su impacto socioeconómico: presión sobre los sistemas de salud, pérdida de productividad, deterioro del turismo y el comercio, contribuyendo a la carga mundial de morbilidad y mortalidad."
+      },
+      {
+        "id": "d18-c6",
+        "question": "¿Cuál es el origen alimenticio y síntoma característico de la Salmonelosis?",
+        "answer": "Origen: huevos, aves, carne de res, leche/jugos no pasteurizados, quesos, frutas y verduras crudas contaminadas. Síntomas: diarrea, fiebre, calambres abdominales y vómitos (6 a 48 h tras la ingesta)."
+      },
+      {
+        "id": "d18-c7",
+        "question": "¿Qué caracteriza a la infección por E. coli O157:H7?",
+        "answer": "Colitis hemorrágica: diarrea aguda (a menudo con sangre), dolores abdominales y vómitos, generalmente sin fiebre. Puede causar insuficiencia renal y es más común en niños ≤4 años."
+      },
+      {
+        "id": "d18-c8",
+        "question": "¿Cuál es el origen alimenticio típico de E. coli O157:H7?",
+        "answer": "Carne de res poco cocida (especialmente hamburguesas), leche y jugo sin pasteurizar, frutas y verduras crudas (ej. brotes) y agua contaminada."
+      },
+      {
+        "id": "d18-c9",
+        "question": "¿Qué es el botulismo y qué lo causa?",
+        "answer": "Intoxicación causada por Clostridium botulinum: vómitos, diarrea, visión borrosa y doble, dificultad para tragar y debilidad muscular. Puede causar insuficiencia respiratoria y la muerte (12 a 72 h)."
+      },
+      {
+        "id": "d18-c10",
+        "question": "¿Cuál es el origen alimenticio del Clostridium botulinum?",
+        "answer": "Alimentos mal enlatados (especialmente verduras enlatadas en el hogar), pescado fermentado, papas asadas en papel de aluminio y ajo envasado."
+      },
+      {
+        "id": "d18-c11",
+        "question": "¿Por qué es peligrosa la Listeria monocytogenes en embarazadas?",
+        "answer": "La listeriosis puede dar síntomas leves similares a la gripe, pero la infección puede ocasionar parto prematuro o muerte fetal. En ancianos o inmunodeprimidos puede causar bacteremia o meningitis."
+      },
+      {
+        "id": "d18-c12",
+        "question": "¿Cuál es el origen alimenticio de Listeria monocytogenes?",
+        "answer": "Leche sin pasteurizar, quesos blandos hechos con leche cruda y carnes preparadas listas para comer (embutidos)."
+      },
+      {
+        "id": "d18-c13",
+        "question": "¿Qué caracteriza la intoxicación por Staphylococcus aureus?",
+        "answer": "Inicio repentino (1 a 6 h) de náuseas y vómitos severos y calambres abdominales. Es una intoxicación por toxina preformada, asociada a manipulación incorrecta de alimentos."
+      },
+      {
+        "id": "d18-c14",
+        "question": "¿Cuál es el origen alimenticio del Staphylococcus aureus?",
+        "answer": "Carnes de res, ensaladas de papa y huevo, y pasteles con crema no refrigerados o refrigerados incorrectamente (alimentos manipulados sin cadena de frío)."
+      },
+      {
+        "id": "d18-c15",
+        "question": "¿Qué caracteriza a la Campilobacteriosis (Campylobacter jejuni)?",
+        "answer": "Diarrea (puede ser con sangre), calambres, fiebre y vómitos (2 a 5 días). Origen: carne de aves cruda o poco cocida, leche sin pasteurizar y agua contaminada."
+      },
+      {
+        "id": "d18-c16",
+        "question": "¿Qué alimentos y síntomas se asocian al Bacillus cereus?",
+        "answer": "Calambres abdominales, diarrea acuosa y náuseas (10 a 16 h). Origen: carnes, guisos, jugo de carne y salsa de vainilla (también arroz mal conservado)."
+      },
+      {
+        "id": "d18-c17",
+        "question": "¿Qué caracteriza a la Shigelosis (disentería bacilar)?",
+        "answer": "Calambres abdominales, fiebre y diarrea; la materia fecal puede contener sangre y mucosidad. Se transmite por alimentos manipulados por una persona infectada (ruta fecal-oral)."
+      },
+      {
+        "id": "d18-c18",
+        "question": "¿Cómo se transmite la Hepatitis A por alimentos?",
+        "answer": "Por frutas y verduras crudas, agua contaminada y alimentos manipulados por una persona infectada. Periodo de incubación largo (~28 días); cursa con ictericia, orina oscura y síntomas gripales."
+      },
+      {
+        "id": "d18-c19",
+        "question": "¿Qué tienen en común Cryptosporidium y Cyclospora cayetanensis?",
+        "answer": "Son parásitos que causan diarrea acuosa prolongada (con posibles recaídas durante semanas). Se asocian a agua o alimentos contaminados y a frutas/verduras frescas importadas."
+      },
+      {
+        "id": "d18-c20",
+        "question": "¿Qué riesgo presenta Vibrio vulnificus y a quiénes afecta más gravemente?",
+        "answer": "Causa vómitos, diarrea, infección transmitida por sangre, fiebre, sangrado bajo la piel y úlceras. Puede ser fatal en personas con enfermedades hepáticas o sistemas inmunitarios débiles. Origen: mariscos/moluscos poco cocidos."
+      },
+      {
+        "id": "d18-c21",
+        "question": "¿En qué entornos ocurre el mayor número de brotes de ETA?",
+        "answer": "Hogar (49,4%), restaurantes (16,1%), instituciones educativas (9,3%) y establecimientos penitenciarios (3,2%)."
+      },
+      {
+        "id": "d18-c22",
+        "question": "¿Cuáles fueron los alimentos de mayor implicación en los brotes de ETA?",
+        "answer": "Queso (19,6%), alimentos mixtos (15,4%), productos cárnicos (12,8%) y mezclas de arroz (12,8%)."
+      },
+      {
+        "id": "d18-c23",
+        "question": "¿Cómo ha evolucionado la incidencia de brotes de ETA en Colombia (2010-2024)?",
+        "answer": "El máximo fue en 2019 (1.010 brotes) y el punto más bajo en 2020 (501 brotes, por la pandemia de COVID-19). En 2024 SIVIGILA reportó 661 brotes, con tasa de ataque del 22,6% y una disminución significativa del 9,5%."
+      },
+      {
+        "id": "d18-c24",
+        "question": "¿Qué departamentos notificaron más brotes de ETA en Colombia en 2024?",
+        "answer": "Antioquia (101 brotes, 15,3%), Cesar (54, 8,2%), Cali (46, 7,0%), Bogotá D.C. (36, 5,4%) y Cartagena (36, 5,4%)."
+      },
+      {
+        "id": "d18-c25",
+        "question": "¿Quién es el grupo de mayor riesgo frente a las ETA?",
+        "answer": "Las personas adultas mayores, los niños, las embarazadas y los inmunocomprometidos, por su mayor vulnerabilidad ante la infección."
+      }
+    ]
   }
 ];
