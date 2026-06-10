@@ -1,0 +1,7 @@
+.git
+Dockerfile
+.dockerignore
+start-tunnel.ps1
+current_link.txt
+scratch_extracted_text.txt
+*.pdf
